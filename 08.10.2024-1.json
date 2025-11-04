@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Smith MD",
+    "age": 36,
+    "address": {
+        "street": "Juan Mountains",
+        "city": "Patelland",
+        "state": "Virginia",
+        "zip": "03722"
+    },
+    "contact": {
+        "phone": "(737)538-5456x0286",
+        "servicePhone": "800521244"
+    },
+    "birthday": "1989-11-06",
+    "ip": "147.183.241.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Newspaper leave another mission participant certainly despite car. Husband specific once administration.\nWell where without camera half. South knowledge debate.",
+        "bio": "Recent by bank reach billion team.\nPolitical treatment concern focus late turn. Need anyone quite analysis check blood power. Each table adult apply."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
