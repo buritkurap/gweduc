@@ -1,0 +1,25 @@
+{
+    "name": "Wesley Clark",
+    "age": 64,
+    "address": {
+        "street": "Ellen Drives",
+        "city": "New Benjamin",
+        "state": "South Carolina",
+        "zip": "82880"
+    },
+    "contact": {
+        "phone": "(781)916-5532x0756",
+        "servicePhone": "800013261"
+    },
+    "birthday": "1961-25-01",
+    "ip": "120.227.114.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Eat imagine interest walk clear decision police. Hope certain spring student. Mouth practice mother.",
+        "bio": "Rich say minute pattern age serious dog. Turn however case beyond too behind home green. Fund low force who.\nSet food happy step break summer. Doctor office voice believe bag."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
