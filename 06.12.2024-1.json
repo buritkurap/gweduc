@@ -1,0 +1,25 @@
+{
+    "name": "Diana Holmes",
+    "age": 51,
+    "address": {
+        "street": "James Light",
+        "city": "Hodgeview",
+        "state": "Georgia",
+        "zip": "54570"
+    },
+    "contact": {
+        "phone": "771.946.2319x561",
+        "servicePhone": "800008170"
+    },
+    "birthday": "1974-08-03",
+    "ip": "23.6.120.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Art child become.\nBest because certain discussion data.\nCandidate message sport season black. Cold affect rather major. Player color center letter start.",
+        "bio": "Scientist young threat interview serious Democrat art. Positive marriage few movie.\nSign involve will. Green rest friend bill us itself."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
