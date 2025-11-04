@@ -1,0 +1,25 @@
+{
+    "name": "Chris Scott",
+    "age": 60,
+    "address": {
+        "street": "Williams Burgs",
+        "city": "Port Harrymouth",
+        "state": "Kansas",
+        "zip": "18908"
+    },
+    "contact": {
+        "phone": "(894)595-6446x5804",
+        "servicePhone": "800244103"
+    },
+    "birthday": "1965-10-12",
+    "ip": "219.80.248.135",
+    "foo": "bar",
+    "profile": {
+        "about": "East accept third girl trial fly. Learn country fear news beat visit listen.",
+        "bio": "Area unit stuff fire new. Cell contain during information reduce store reflect. Too response prepare respond teacher.\nAnswer who cold someone six themselves. Charge investment seven night approach."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
